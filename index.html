@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INANIS: Into the Abyss</title>
+<meta name="description" content="A clicker mixed with a detective story. Someone on your crew is sabotaging the rocket. Free demo on Steam.">
+<meta property="og:title" content="INANIS: Into the Abyss">
+<meta property="og:description" content="A clicker mixed with a detective story. Someone on your crew is sabotaging the rocket. Free demo on Steam.">
+<meta property="og:image" content="https://redhamstergames.github.io/img/share.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="alarm">
+<header class="top wrap">
+  <a class="mark" href="index.html">INANIS</a>
+  <nav aria-label="Main"><a href="index.html" aria-current="page">Game</a><a href="devlog/index.html">Devlog</a><a href="press.html">Press</a></nav>
+</header>
+<main id="top">
+  <div class="intro wrap">
+    <div>
+      <h1>Someone on your crew is sabotaging the rocket.</h1>
+      <p class="lead">INANIS: Into the Abyss is a clicker mixed with a detective story. You are the captain of a rocket heading for the edge of the Solar System, and there are gaps in your memory.</p>
+      <div class="acts"><a class="btn" href="https://store.steampowered.com/app/3867730/?utm_source=website&amp;utm_medium=home_top">Play the free demo on Steam</a></div>
+    </div>
+    <section class="case" aria-labelledby="case-title">
+      <h2 id="case-title">Alarm: life support system</h2>
+      <ul id="clues"></ul>
+      <p class="say" id="say" aria-live="polite">Someone broke it on purpose.</p>
+      <button class="btn quiet" id="again" type="button" hidden>Next case</button>
+    </section>
+  </div>
+  <div class="lineup" role="group" aria-label="Suspects">
+    <button class="sus" type="button" data-id="josh" aria-label="Accuse Josh: left-handed, big shoes, coffee, bare hands">
+      <span class="pic"><img src="img/josh.webp" alt="" width="565" height="900" style="--h:96%"></span>
+      <span class="plate"><strong>Josh</strong><span>left-handed</span><span>big shoes</span><span>coffee</span><span>bare hands</span></span>
+    </button>
+    <button class="sus" type="button" data-id="catelyn" aria-label="Accuse Catelyn: left-handed, small shoes, tea, gloves">
+      <span class="pic"><img src="img/catelyn.webp" alt="" width="652" height="900" style="--h:80%"></span>
+      <span class="plate"><strong>Catelyn</strong><span>left-handed</span><span>small shoes</span><span>tea</span><span>gloves</span></span>
+    </button>
+    <button class="sus" type="button" data-id="mark" aria-label="Accuse Mark: right-handed, big shoes, tea, gloves">
+      <span class="pic"><img src="img/mark.webp" alt="" width="765" height="900" style="--h:95%"></span>
+      <span class="plate"><strong>Mark</strong><span>right-handed</span><span>big shoes</span><span>tea</span><span>gloves</span></span>
+    </button>
+    <button class="sus" type="button" data-id="jimmy" aria-label="Accuse Jimmy: right-handed, big shoes, coffee, bare hands">
+      <span class="pic"><img src="img/jimmy.webp" alt="" width="900" height="840" style="--h:86%"></span>
+      <span class="plate"><strong>Jimmy</strong><span>right-handed</span><span>big shoes</span><span>coffee</span><span>bare hands</span></span>
+    </button>
+    <button class="sus" type="button" data-id="susan" aria-label="Accuse Susan: right-handed, small shoes, tea, gloves">
+      <span class="pic"><img src="img/susan.webp" alt="" width="544" height="900" style="--h:96%"></span>
+      <span class="plate"><strong>Susan</strong><span>right-handed</span><span>small shoes</span><span>tea</span><span>gloves</span></span>
+    </button>
+    <button class="sus" type="button" data-id="beth" aria-label="Accuse Beth: right-handed, small shoes, coffee, bare hands">
+      <span class="pic"><img src="img/beth.webp" alt="" width="557" height="900" style="--h:82%"></span>
+      <span class="plate"><strong>Beth</strong><span>right-handed</span><span>small shoes</span><span>coffee</span><span>bare hands</span></span>
+    </button>
+  </div>
+</main>
+</div>
+
+<div class="part wrap">
+  <section class="feat">
+    <figure><img src="img/investigation.webp" width="1600" height="900" loading="lazy" alt="Investigation screen with clues, crew statements and the option to accuse someone"></figure>
+    <div><h2>Traces never lie. People do.</h2><p>When something breaks, you get clues, statements and a limited amount of authority to spend on questions. Then you decide who to accuse. You can be wrong.</p></div>
+  </section>
+  <section class="feat flip">
+    <figure><img src="img/board.webp" width="1600" height="900" loading="lazy" alt="Cork evidence board with crew photos connected by coloured threads"></figure>
+    <div><h2>Build a theory. It may be nonsense.</h2><p>Pin photos to the board and connect them with thread. The captain always draws some conclusion, and a stamp tells you whether it holds up or is just a guess.</p></div>
+  </section>
+  <section class="feat">
+    <figure><img src="img/talk-susan.webp" width="1600" height="900" loading="lazy" alt="Conversation scene. Susan Chernovsky answers Jimmy: No."></figure>
+    <div><h2>Listen in on the crew</h2><p>They talk to each other whether you are there or not.</p>
+      <ul class="quotes">
+        <li><b>Susan</b>I can keep silent in four languages.</li>
+        <li><b>Jimmy</b>No, I'm not standing at the fridge. I'm standing next to the fridge.</li>
+        <li><b>Beth</b>I found a bolt. I don't know where it came from. That's the worst kind of bolt.</li>
+      </ul></div>
+  </section>
+</div>
+
+<section class="more part"><div class="wrap">
+  <h2>And keep them alive in the meantime</h2>
+  <div class="grid">
+    <div><figure><img src="img/upgrades.webp" width="1600" height="900" loading="lazy" alt="Rocket upgrades screen"></figure><h3>Upgrade the rocket</h3><p>Mine niobium and make the engine faster. The distances between planets are real, and the ship keeps flying when you close the game, only slower.</p></div>
+    <div><figure><img src="img/pharmacy.webp" width="1600" height="900" loading="lazy" alt="Pharmacy screen with recipes and a mortar"></figure><h3>Treat the sick</h3><p>Everyone on board eats, sleeps, gets stressed and can fall ill. If someone dies, they stay dead.</p></div>
+    <div><figure><img src="img/rover.webp" width="1600" height="900" loading="lazy" alt="Rover driving across the surface of the Moon"></figure><h3>Drive the rover</h3><p>Look for things people left behind on the Moon before the battery runs out.</p></div>
+    <div><figure><img src="img/event.webp" width="1600" height="900" loading="lazy" alt="Event: mold in the greenhouse, with three possible decisions"></figure><h3>Decide in time</h3><p>There is mold in the greenhouse and you have a few hours. Doing nothing is also a decision.</p></div>
+  </div>
+</div></section>
+
+<div class="part wrap two">
+  <section><h2>From the devlog</h2><p class="date">28 December 2026</p><p><a href="devlog/the-clicker-that-grew-a-crew.html">The clicker that grew a crew</a></p><p>How a small game about a rocket ended up with 38 pages of story and six people who may be lying to you.</p></section>
+  <section><h2>Who makes it</h2><p>INANIS is made by Red Hamster Games. All the characters were drawn by Andrea, a human artist.</p><p>AI tools helped with code, writing, translations and some of the other images. The game does not generate anything while it runs.</p></section>
+</div>
+
+<div class="end"><div class="wrap"><h2>The demo is free and ends at Phobos.</h2><a class="btn" href="https://store.steampowered.com/app/3867730/?utm_source=website&amp;utm_medium=home_bottom">Get it on Steam</a></div></div>
+<footer><div class="wrap"><span>Red Hamster Games</span><span>Character art by Andrea</span><a href="https://www.tiktok.com/@redhamstergames">TikTok</a></div></footer>
+<script src="case.js"></script>
+</body>
+</html>
